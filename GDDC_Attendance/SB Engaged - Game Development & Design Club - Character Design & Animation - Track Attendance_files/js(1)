@@ -1,0 +1,59 @@
+(function() {
+var initialTopbarState = {"context":{"xsrfToken":"CfDJ8Az9GcAD4TpIm2NmyW6ywWGUvdleSGBXapcGe0DP5JcmzRm3bkLRGH_mi2BoOgIDWIsRsvGrInBCp3daYaN2qQdkTXd3eKiBbljmvcWkDNA9hi9saqM8dj9et808eQY8FBTUZXKjq9mxZXArttO3AiMuikKwaLROG4egwio4PuJRU57yRgv9FfP_o67ZZeTRRg","jwtToken":"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6IjY1UFdPSDZQWVBwZDVuU3Bmb2VVbkZYUXVkbyIsImtpZCI6IjY1UFdPSDZQWVBwZDVuU3Bmb2VVbkZYUXVkbyJ9.eyJpc3MiOiJodHRwczovL2NhbXB1c2xhYnMuY29tL2lkZW50aXR5LyIsImF1ZCI6Imh0dHBzOi8vY2FtcHVzbGFicy5jb20vaWRlbnRpdHkvcmVzb3VyY2VzIiwiZXhwIjoxNzc1NjU4ODk0LCJuYmYiOjE3NzU1NzI0OTQsImNsaWVudF9pZCI6ImNvbGxlZ2lhdGVMaW5rV2ViIiwic2NvcGUiOlsib3BlbmlkIiwicHJvZmlsZSIsImluc3RpdHV0aW9uIl0sInN1YiI6IjUxZWEzYzEyLTcyYmMtNDYwYS04ZDc2LTFkNzMzZWJmOGZmNyIsImF1dGhfdGltZSI6MTc3NTU3MjQ5NCwiaWRwIjoiY2xfZmVkX3Byb3ZpZGVyIiwiY2xfaW5zdF9uYW1lIjoiU3RvbnkgQnJvb2sgVW5pdmVyc2l0eSIsImNsX2luc3RfaWQiOiIxMjYiLCJhbXIiOlsiZXh0ZXJuYWwiXX0.vLp2wYZaFHT2Np3a-UpO0OxpNgJBg82VyZVjBzhfNxBje9rrMa9nTSvGxM_8NP_pyuMxYgxTAkZkcAlaSq8lSXa7Wa0plaEMQwwQxKbFNmy5Stl7FHp6PowQ8PIZsIa6BvwTtgMCyTjOXN1_Su8nhyTJA6ED6LdHpXbvr5IsmVuLu-m9NwTkjz28agYSctKR5K7WW24RQxOqJI-bvNDw4Bh9K2Cko7eeNaBIvhemZbbsJA_4TmaZiajJ2qReosflyBaGX8nW8gvAS6fPtUrKA4i2MZibxqLXmpdkaNim4PMBYi5YIxFv6SxttmGXfsOfkWEPj5MQ0Md4UuHV32LJzQ","environment":"USA","institution":{"id":126,"name":"SB Engaged","src":"https://se-images.campuslabs.com/clink/images/b91cc53c-459b-4325-ab36-c4b147a75ae2269969c2-c73c-4473-9bb7-570311705fa7.png","accentColor":"#990000","config":{"institution":{"name":"Stony Brook University","campusLabsHostUrl":"https://stonybrook.campuslabs.com/engage/"},"communityTimeZone":"America/New_York","communityDirectoryEnabled":true,"analytics":{"enabled":true,"property":"G-88FFTJ915M"},"documents":{"enabled":true},"elections":{"enabled":true},"finance":{"enabled":false},"outcomes":{"enabled":true},"serviceHours":{"enabled":true},"transcript":{"enabled":true,"displayName":"Involvement Record"},"curriculum":{"enabled":false},"experiences":{"enabled":true},"eventPass":{"enabled":true},"corq":{"enabled":true},"textMessaging":{"enabled":true}},"configuration":{"timeZone":"America/New_York","brandName":"SB Engaged","preferredName":"Stony Brook University","campusLabsHostUrl":"https://stonybrook.campuslabs.com/engage/","communityDirectory":{"enabled":true},"analytics":{"enabled":true},"documents":{"enabled":true},"elections":{"enabled":true},"finance":{"purchaseRequestPayeeEnabled":false,"enabled":false},"financePurchaseRequests":null,"financeFundingRequests":null,"budgeting":{"enabled":true},"roomReservation":{"enabled":false},"outcomes":{"enabled":true},"serviceHours":{"enabled":true},"transcript":{"displayName":"Involvement Record","enabled":true},"paths":{"enabled":false},"experiences":{"enabled":true},"eventPass":{"available":true,"enabled":true},"corq":{"enabled":true},"voterEngagement":{"referralLink":"https://campuslabs.turbovote.org/?r=Engage-126","enabled":false},"textMessaging":{"enabled":true}}},"user":{"id":"51ea3c12-72bc-460a-8d76-1d733ebf8ff7","accountId":"51ea3c12-72bc-460a-8d76-1d733ebf8ff7","identifiers":{"communityMemberId":38152852,"accountId":"51ea3c12-72bc-460a-8d76-1d733ebf8ff7","username":"ssenthil@stonybrook.edu","campusEmail":"Santhosh.Senthil@stonybrook.edu","swipeCardIdentifier":"115871889"},"firstName":"Santhosh","lastName":"Senthil","src":null,"permissionView":0,"permissionFull":0,"isSystemAdmin":false,"isImpersonating":false,"branchAdminBranchIds":[]},"org":{"id":337609,"title":"Game Development & Design Club","orgKey":"gddc","src":"https://se-images.campuslabs.com/clink/images/3e8fb984-3d4b-4b8f-b55d-bf9644824435b13248a1-5026-41b7-bb08-8a6739151fc5.png","permissionView":268435455,"permissionFull":268435455,"branch":{"id":65738,"title":"Stony Brook University","orgKey":"stony-brook-university","src":null},"isInactive":false,"config":{"documents":{"enabled":true},"events":{"enabled":true},"elections":{"enabled":true},"finance":{"enabled":false},"financePurchaseRequests":{"enabled":false},"financeFundingRequests":{"enabled":false},"budgeting":{"enabled":true},"roomReservation":{"enabled":false},"forms":{"enabled":true},"roster":{"enabled":true},"outcomes":{"enabled":true},"gallery":{"enabled":true},"serviceHours":{"enabled":true}}},"imageServerBaseUrl":"https://se-images.campuslabs.com/clink/images/","contextRoot":"/engage"},"filePath":"https://static.campuslabsengage.com/comp-navigation/latest/navigation/standalone/main.esm.js.gz?v=ea49b8d3-4566-42a2-8418-3db06f45b0ff","links":{"branch":null,"organization":[{"active":false,"link":"/engage/actioncenter/organization/gddc/roster","label":"Roster","iconClass":"user-plus","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/actioncenter/organization/gddc/about","label":"About","iconClass":"info-circle","newWindow":false,"dividerAfter":false},{"active":true,"link":"/engage/actioncenter/organization/gddc/events","label":"Events","iconClass":"calendar","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/actioncenter/organization/gddc/news","label":"News","iconClass":"newspaper-o","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/actioncenter/organization/gddc/gallery","label":"Gallery","iconClass":"picture-o","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/actioncenter/organization/gddc/documents","label":"Documents","iconClass":"file-text-o","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/forms/actioncenter/organization/gddc","label":"Forms","iconClass":"files-o","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/actioncenter/organization/gddc/elections","label":"Elections","iconClass":"gavel","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/finance/gddc/requests/budget","label":"Finance","iconClass":"money","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/actioncenter/organization/gddc/servicehours","label":"Service Hours","iconClass":"certificate","newWindow":false,"dividerAfter":false}],"discovery":[{"active":false,"link":"/engage/","label":"Home","iconClass":"home","newWindow":false,"dividerAfter":false},{"active":true,"link":"/engage/events","label":"Events","iconClass":"calendar","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/organizations","label":"Organizations","iconClass":"users","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/news","label":"News","iconClass":"newspaper-o","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/forms","label":"Forms","iconClass":"files-o","newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/service-opportunities","label":"Service","iconClass":"certificate","newWindow":false,"dividerAfter":false}],"userDrawer":[{"active":false,"link":"/engage/eventpass","label":"Event Pass","iconClass":"qrcode","newWindow":true,"dividerAfter":true},{"active":false,"link":"/engage/involvement/pastevents","label":"Event History","iconClass":null,"newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/involvement/currentmemberships","label":"My Organizations","iconClass":null,"newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/involvement/experiences","label":"Experiences","iconClass":null,"newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/involvement/servicehours","label":"Service Hours","iconClass":null,"newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/involvement/transcript","label":"Involvement Record","iconClass":null,"newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/submissions","label":"Submissions","iconClass":null,"newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/notifications","label":"Notifications","iconClass":null,"newWindow":false,"dividerAfter":false},{"active":false,"link":"/engage/actioncenter/downloads","label":"Downloads","iconClass":null,"newWindow":false,"dividerAfter":false}]},"launchDarkly":{"microsoft-clarity":true}};
+var topbarFile = 'https://static.campuslabsengage.com/comp-navigation/latest/navigation/standalone/main.esm.js.gz?v=ea49b8d3-4566-42a2-8418-3db06f45b0ff';
+function storageAvailable(type) {
+try {
+var storage = window[type],
+x = '__storage_test__';
+storage.setItem(x, x);
+storage.removeItem(x);
+return true;
+} catch (e) {
+return (
+e instanceof DOMException &&
+(e.code === 22 ||
+e.code === 1014 ||
+e.name === 'QuotaExceededError' ||
+e.name === 'NS_ERROR_DOM_QUOTA_REACHED') &&
+storage.length !== 0
+);
+}
+}
+
+if (!storageAvailable('sessionStorage')) {
+window.engageStorage = {
+_data: {},
+setItem: function(id, val) {
+return (this._data[id] = String(val));
+},
+getItem: function(id) {
+return this._data.hasOwnProperty(id) ? this._data[id] : undefined;
+},
+removeItem: function(id) {
+return delete this._data[id];
+},
+clear: function() {
+return (this._data = {});
+},
+};
+} else {
+window.engageStorage = window.sessionStorage;
+}
+
+window.engageStorage.setItem(
+'initialTopbarState',
+JSON.stringify(initialTopbarState)
+);
+window.engageStorage.setItem('topbarFile', topbarFile);
+})();
+
+
+  (function(c,l,a,r,i,t,y){
+  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "3xldl8atnn");
+
+if (global === undefined) {
+  var global = window;
+}

@@ -1,0 +1,4 @@
+(function(n){var t=n.module("cl.featureUpdateOverlay",["cl.featureUpdate.constants"]);t.controller("FeatureUpdateOverlayController",["$scope","$http","$sce","webApiPath",function(n,t,i,r){$.cookie("hasSeenAnnouncement")||($.cookie("hasSeenAnnouncement","true",{path:"/"}),n.hasAnnouncement=!1,n.getLatestUpdate=function(){t.get(r+"announcement/latest",{}).success(function(t){t.HasAnnouncement&&(t.ShortMessage=i.trustAsHtml(t.ShortMessage),t.LongMessage=i.trustAsHtml(t.LongMessage),n.announcement=t,n.hasAnnouncement=!0)}).error(function(){})},n.getLatestUpdate(),n.dismiss=function(){n.hasAnnouncement=!1;n.markSeen(n.announcement.Id)},n.markSeen=function(n){t.post(r+"announcement/markseen",{announcementId:n}).success(function(){}).error(function(){})})}])})(angular)
+//# sourceMappingURL=campuslabs.collegiatelink.featureupdate.v4.0.036.js.map
+
+//# sourceMappingURL=campuslabs.collegiatelink.featureupdate.v4.0.036.js.map
