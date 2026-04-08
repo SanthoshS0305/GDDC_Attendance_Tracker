@@ -31,9 +31,9 @@ python attendance.py lookup <email>
 **Example:**
 
 ```
-$ python attendance.py lookup sylvester.y.li@stonybrook.edu
+$ python attendance.py lookup wolfie.seawolf@stonybrook.edu
 
-Name:             Sylvester Li
+Name:             Wolfie Seawolf
 Events Attended:  1
 Events:
   - Godot 101
